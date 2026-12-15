@@ -1,693 +1,738 @@
 [
  {
   "title": "@truexanewsua",
-  "avg_views": 458000,
-  "posts": 42
- },
- {
-  "title": "@mash",
-  "avg_views": 302000,
-  "posts": 25
+  "avg_views": 449000,
+  "posts": 40
  },
  {
   "title": "@yurasumy",
-  "avg_views": 298000,
-  "posts": 13
- },
- {
-  "title": "@insiderUKR",
-  "avg_views": 284500,
-  "posts": 42
+  "avg_views": 416500,
+  "posts": 22
  },
  {
   "title": "@readovkanews",
-  "avg_views": 257000,
-  "posts": 47
+  "avg_views": 306000,
+  "posts": 45
+ },
+ {
+  "title": "@insiderUKR",
+  "avg_views": 254000,
+  "posts": 38
+ },
+ {
+  "title": "@mash",
+  "avg_views": 243000,
+  "posts": 30
  },
  {
   "title": "@ecotopor",
-  "avg_views": 233000,
-  "posts": 14
- },
- {
-  "title": "@yurydud",
-  "avg_views": 163000,
-  "posts": 3
+  "avg_views": 212000,
+  "posts": 23
  },
  {
   "title": "Ateo Breaking",
-  "avg_views": 155000,
-  "posts": 101
- },
- {
-  "title": "@bazabazon",
-  "avg_views": 148500,
-  "posts": 24
- },
- {
-  "title": "@msk_live (мск)",
-  "avg_views": 142000,
-  "posts": 19
+  "avg_views": 154000,
+  "posts": 87
  },
  {
   "title": "@bbbreaking",
-  "avg_views": 138000,
-  "posts": 65
+  "avg_views": 153000,
+  "posts": 56
  },
  {
-  "title": "@meduzalive",
-  "avg_views": 129000,
-  "posts": 46
- },
- {
-  "title": "@ostorozhno_novosti",
-  "avg_views": 128500,
-  "posts": 26
- },
- {
-  "title": "@ekaterina_mizulina",
-  "avg_views": 120500,
-  "posts": 4
- },
- {
-  "title": "@rybar",
-  "avg_views": 117000,
+  "title": "@bazabazon",
+  "avg_views": 148000,
   "posts": 25
  },
  {
+  "title": "@msk_live (мск)",
+  "avg_views": 147000,
+  "posts": 25
+ },
+ {
+  "title": "@ostorozhno_novosti",
+  "avg_views": 144500,
+  "posts": 18
+ },
+ {
+  "title": "@yurydud",
+  "avg_views": 141500,
+  "posts": 2
+ },
+ {
+  "title": "@meduzalive",
+  "avg_views": 117000,
+  "posts": 44
+ },
+ {
   "title": "@shot_shot",
-  "avg_views": 108500,
-  "posts": 24
+  "avg_views": 105000,
+  "posts": 25
+ },
+ {
+  "title": "@ekaterina_mizulina",
+  "avg_views": 105000,
+  "posts": 7
  },
  {
   "title": "@RVvoenkor",
   "avg_views": 104000,
-  "posts": 65
+  "posts": 48
  },
  {
-  "title": "@uniannet",
-  "avg_views": 102000,
-  "posts": 61
- },
- {
-  "title": "@generalsvr",
-  "avg_views": 98400,
-  "posts": 3
- },
- {
-  "title": "@dvachannel",
-  "avg_views": 93400,
-  "posts": 50
- },
- {
-  "title": "@rhymestg",
-  "avg_views": 91200,
-  "posts": 37
- },
- {
-  "title": "@topor",
-  "avg_views": 91100,
+  "title": "@rybar",
+  "avg_views": 97600,
   "posts": 25
  },
  {
-  "title": "@ru2ch",
-  "avg_views": 83100,
-  "posts": 49
- },
- {
-  "title": "@newsmoscow",
-  "avg_views": 71000,
-  "posts": 13
- },
- {
-  "title": "@live_piter (спб)",
-  "avg_views": 63100,
-  "posts": 14
- },
- {
-  "title": "@zhidkovskiy_talk",
-  "avg_views": 59850,
-  "posts": 4
- },
- {
-  "title": "@veronikastepanova20011",
-  "avg_views": 58650,
-  "posts": 8
- },
- {
-  "title": "@pl_syrenka",
-  "avg_views": 54500,
+  "title": "@generalsvr",
+  "avg_views": 93200,
   "posts": 1
  },
  {
-  "title": "@chtddd",
-  "avg_views": 50200,
-  "posts": 20
+  "title": "@dvachannel",
+  "avg_views": 92600,
+  "posts": 39
  },
  {
-  "title": "@mig41",
-  "avg_views": 47850,
-  "posts": 26
- },
- {
-  "title": "@Lepragram",
-  "avg_views": 44450,
-  "posts": 28
- },
- {
-  "title": "@bbcrussian",
-  "avg_views": 41900,
-  "posts": 37
- },
- {
-  "title": "@ostorozhno_moskva",
-  "avg_views": 41100,
-  "posts": 23
- },
- {
-  "title": "@novosti_russia360",
-  "avg_views": 40050,
+  "title": "@rhymestg",
+  "avg_views": 91250,
   "posts": 24
  },
  {
+  "title": "@topor",
+  "avg_views": 90900,
+  "posts": 25
+ },
+ {
+  "title": "@uniannet",
+  "avg_views": 89900,
+  "posts": 40
+ },
+ {
+  "title": "@ru2ch",
+  "avg_views": 86000,
+  "posts": 37
+ },
+ {
+  "title": "@live_piter (спб)",
+  "avg_views": 66300,
+  "posts": 19
+ },
+ {
+  "title": "@newsmoscow",
+  "avg_views": 62800,
+  "posts": 14
+ },
+ {
+  "title": "@veronikastepanova20011",
+  "avg_views": 57900,
+  "posts": 7
+ },
+ {
+  "title": "@ostorozhno_moskva",
+  "avg_views": 52600,
+  "posts": 13
+ },
+ {
+  "title": "@Lepragram",
+  "avg_views": 46500,
+  "posts": 32
+ },
+ {
+  "title": "@zhidkovskiy_talk",
+  "avg_views": 44400,
+  "posts": 5
+ },
+ {
+  "title": "@novosti_russia360",
+  "avg_views": 42450,
+  "posts": 26
+ },
+ {
+  "title": "@mig41",
+  "avg_views": 42000,
+  "posts": 34
+ },
+ {
+  "title": "@chtddd",
+  "avg_views": 39700,
+  "posts": 31
+ },
+ {
   "title": "@rlz_the_kraken",
+  "avg_views": 37000,
+  "posts": 35
+ },
+ {
+  "title": "@bbcrussian",
   "avg_views": 36300,
   "posts": 39
  },
  {
-  "title": "@nfedkoo",
-  "avg_views": 35900,
-  "posts": 2
- },
- {
   "title": "@DeCenter",
-  "avg_views": 32200,
-  "posts": 9
+  "avg_views": 32250,
+  "posts": 18
  },
  {
   "title": "@russicaRU",
-  "avg_views": 31600,
-  "posts": 22
+  "avg_views": 30900,
+  "posts": 27
  },
  {
   "title": "@rbc_news",
-  "avg_views": 30700,
-  "posts": 65
+  "avg_views": 30000,
+  "posts": 48
  },
  {
   "title": "@Sladkov_plus",
-  "avg_views": 27200,
-  "posts": 4
- },
- {
-  "title": "@opersvodki",
-  "avg_views": 26700,
-  "posts": 13
- },
- {
-  "title": "@ejdailyru",
-  "avg_views": 26100,
-  "posts": 64
- },
- {
-  "title": "@staraya",
-  "avg_views": 26000,
-  "posts": 8
- },
- {
-  "title": "@sashakots",
-  "avg_views": 25000,
-  "posts": 15
- },
- {
-  "title": "@rostov0 (ростов)",
-  "avg_views": 24600,
+  "avg_views": 30000,
   "posts": 5
  },
  {
-  "title": "@fontankaspb (спб)",
-  "avg_views": 24400,
-  "posts": 29
+  "title": "@news_kremlin",
+  "avg_views": 27000,
+  "posts": 5
  },
  {
-  "title": "@MariaVladimirovnaZakharova",
-  "avg_views": 23900,
+  "title": "@ilyaraevskiyalive",
+  "avg_views": 26950,
+  "posts": 2
+ },
+ {
+  "title": "@fontankaspb (спб)",
+  "avg_views": 26550,
+  "posts": 28
+ },
+ {
+  "title": "@opersvodki",
+  "avg_views": 25600,
+  "posts": 17
+ },
+ {
+  "title": "@tb_invest_official",
+  "avg_views": 24100,
   "posts": 5
  },
  {
   "title": "@PlushevChannel",
-  "avg_views": 23650,
-  "posts": 10
+  "avg_views": 23800,
+  "posts": 13
  },
  {
-  "title": "@AteoGo",
-  "avg_views": 21300,
-  "posts": 1
+  "title": "@rostov0 (ростов)",
+  "avg_views": 23450,
+  "posts": 6
  },
  {
-  "title": "@tb_invest_official",
-  "avg_views": 17800,
+  "title": "@nfedkoo",
+  "avg_views": 22400,
   "posts": 2
  },
  {
+  "title": "@ejdailyru",
+  "avg_views": 22200,
+  "posts": 51
+ },
+ {
   "title": "@mod_russia",
-  "avg_views": 17500,
-  "posts": 35
+  "avg_views": 20400,
+  "posts": 34
+ },
+ {
+  "title": "@staraya",
+  "avg_views": 20300,
+  "posts": 9
  },
  {
   "title": "@infantmilitario",
-  "avg_views": 17500,
-  "posts": 55
+  "avg_views": 18850,
+  "posts": 52
  },
  {
-  "title": "@itsreallynot",
-  "avg_views": 17300,
+  "title": "@MariaVladimirovnaZakharova",
+  "avg_views": 18600,
+  "posts": 11
+ },
+ {
+  "title": "@infomoscow24",
+  "avg_views": 18400,
+  "posts": 47
+ },
+ {
+  "title": "@patriot_za_granitsey",
+  "avg_views": 18200,
+  "posts": 8
+ },
+ {
+  "title": "@sashakots",
+  "avg_views": 17700,
+  "posts": 23
+ },
+ {
+  "title": "@AteoGo",
+  "avg_views": 17200,
+  "posts": 2
+ },
+ {
+  "title": "@belgorod_life (белгород)",
+  "avg_views": 16600,
   "posts": 1
  },
  {
   "title": "@ru4chan",
-  "avg_views": 16650,
-  "posts": 26
- },
- {
-  "title": "@iron_feliks",
-  "avg_views": 16350,
-  "posts": 14
- },
- {
-  "title": "@neuesausrussland",
-  "avg_views": 15700,
-  "posts": 11
- },
- {
-  "title": "@patriot_za_granitsey",
-  "avg_views": 15400,
-  "posts": 5
- },
- {
-  "title": "@commerc",
-  "avg_views": 15200,
-  "posts": 6
+  "avg_views": 16400,
+  "posts": 27
  },
  {
   "title": "@pikabu",
-  "avg_views": 14800,
-  "posts": 39
+  "avg_views": 16400,
+  "posts": 35
  },
  {
-  "title": "@thebell_io",
-  "avg_views": 14550,
-  "posts": 10
+  "title": "@iron_feliks",
+  "avg_views": 16300,
+  "posts": 20
  },
  {
-  "title": "@infomoscow24",
-  "avg_views": 14500,
-  "posts": 48
+  "title": "@Kursk_tut (курск)",
+  "avg_views": 16300,
+  "posts": 1
  },
  {
-  "title": "@operdrain",
-  "avg_views": 14000,
-  "posts": 3
- },
- {
-  "title": "@minskinter",
-  "avg_views": 13200,
-  "posts": 18
- },
- {
-  "title": "@wrenjapan",
-  "avg_views": 12700,
+  "title": "@neuesausrussland",
+  "avg_views": 16100,
   "posts": 9
  },
  {
-  "title": "@theinsider",
-  "avg_views": 12550,
-  "posts": 42
- },
- {
-  "title": "@news_sirena",
-  "avg_views": 12500,
-  "posts": 13
- },
- {
-  "title": "@istories_media",
-  "avg_views": 12465,
-  "posts": 4
- },
- {
-  "title": "@meduza_news",
-  "avg_views": 12350,
-  "posts": 42
- },
- {
-  "title": "SVTV NEWS",
-  "avg_views": 12250,
-  "posts": 56
- },
- {
-  "title": "@mediazzzona",
-  "avg_views": 11550,
-  "posts": 18
- },
- {
-  "title": "@moscow360new (мск)",
-  "avg_views": 11000,
-  "posts": 34
- },
- {
-  "title": "@topwar_official",
-  "avg_views": 10900,
-  "posts": 7
- },
- {
-  "title": "@emigriceps",
-  "avg_views": 10425,
-  "posts": 4
- },
- {
-  "title": "@currenttime",
-  "avg_views": 10400,
-  "posts": 34
- },
- {
-  "title": "@tass_agency",
-  "avg_views": 9740,
-  "posts": 73
- },
- {
-  "title": "@dwglavnoe",
-  "avg_views": 9380,
-  "posts": 49
- },
- {
-  "title": "@ia_panorama",
-  "avg_views": 8920,
-  "posts": 10
- },
- {
-  "title": "@balkanossiper",
-  "avg_views": 8855,
-  "posts": 10
- },
- {
-  "title": "@kommersant",
-  "avg_views": 8830,
-  "posts": 49
- },
- {
-  "title": "@vadresah",
-  "avg_views": 8620,
-  "posts": 11
- },
- {
-  "title": "@teamnavalny",
-  "avg_views": 8375,
-  "posts": 2
- },
- {
-  "title": "@LIVfashionmag",
-  "avg_views": 7540,
-  "posts": 22
+  "title": "@operdrain",
+  "avg_views": 15100,
+  "posts": 5
  },
  {
   "title": "@alfa_investments",
-  "avg_views": 7460,
-  "posts": 3
+  "avg_views": 15100,
+  "posts": 5
  },
  {
-  "title": "@radiosvoboda",
-  "avg_views": 7300,
-  "posts": 49
+  "title": "@minskinter",
+  "avg_views": 15000,
+  "posts": 16
+ },
+ {
+  "title": "@istories_media",
+  "avg_views": 15000,
+  "posts": 12
+ },
+ {
+  "title": "@moscow360new (мск)",
+  "avg_views": 13650,
+  "posts": 28
+ },
+ {
+  "title": "@thebell_io",
+  "avg_views": 13300,
+  "posts": 19
+ },
+ {
+  "title": "@Belarust",
+  "avg_views": 13000,
+  "posts": 1
+ },
+ {
+  "title": "SVTV NEWS",
+  "avg_views": 12900,
+  "posts": 48
+ },
+ {
+  "title": "@ttepllota",
+  "avg_views": 12890,
+  "posts": 2
+ },
+ {
+  "title": "@theinsider",
+  "avg_views": 12600,
+  "posts": 40
+ },
+ {
+  "title": "@news_sirena",
+  "avg_views": 12400,
+  "posts": 21
+ },
+ {
+  "title": "@meduza_news",
+  "avg_views": 12200,
+  "posts": 45
+ },
+ {
+  "title": "@wrenjapan",
+  "avg_views": 11350,
+  "posts": 10
+ },
+ {
+  "title": "@commerc",
+  "avg_views": 11250,
+  "posts": 10
+ },
+ {
+  "title": "@tass_agency",
+  "avg_views": 10900,
+  "posts": 54
+ },
+ {
+  "title": "@topwar_official",
+  "avg_views": 10015,
+  "posts": 8
+ },
+ {
+  "title": "@ia_panorama",
+  "avg_views": 9990,
+  "posts": 11
+ },
+ {
+  "title": "@mediazona_exclusive",
+  "avg_views": 9785,
+  "posts": 6
+ },
+ {
+  "title": "@dwglavnoe",
+  "avg_views": 9475,
+  "posts": 46
+ },
+ {
+  "title": "@currenttime",
+  "avg_views": 9115,
+  "posts": 36
+ },
+ {
+  "title": "@emigriceps",
+  "avg_views": 8660,
+  "posts": 6
+ },
+ {
+  "title": "@mediazzzona",
+  "avg_views": 8470,
+  "posts": 29
+ },
+ {
+  "title": "@svobodnieslova",
+  "avg_views": 8409,
+  "posts": 6
+ },
+ {
+  "title": "@kommersant",
+  "avg_views": 8320,
+  "posts": 48
+ },
+ {
+  "title": "@vadresah",
+  "avg_views": 8080,
+  "posts": 11
  },
  {
   "title": "@informburo_sfd",
-  "avg_views": 7295,
-  "posts": 72
+  "avg_views": 7340,
+  "posts": 56
  },
  {
   "title": "@belgorod01 (белгород)",
   "avg_views": 7230,
-  "posts": 17
- },
- {
-  "title": "@ponomarb1",
-  "avg_views": 7220,
-  "posts": 7
- },
- {
-  "title": "@rianovostiAmerica",
-  "avg_views": 7110,
-  "posts": 27
- },
- {
-  "title": "@SIL0VIKI",
-  "avg_views": 6820,
-  "posts": 18
- },
- {
-  "title": "@svobodnieslova",
-  "avg_views": 6490,
-  "posts": 1
- },
- {
-  "title": "@minsk3",
-  "avg_views": 6330,
-  "posts": 15
- },
- {
-  "title": "@Agdchan",
-  "avg_views": 6160,
-  "posts": 5
- },
- {
-  "title": "@government_rus",
-  "avg_views": 6140,
-  "posts": 7
- },
- {
-  "title": "@sotaproject",
-  "avg_views": 5930,
-  "posts": 51
- },
- {
-  "title": "@belgorod_life (белгород)",
-  "avg_views": 5930,
-  "posts": 1
- },
- {
-  "title": "@mash_batash (уфа)",
-  "avg_views": 5900,
-  "posts": 7
- },
- {
-  "title": "@rybar_africa",
-  "avg_views": 5890,
-  "posts": 21
- },
- {
-  "title": "@Kursk_tut (курск)",
-  "avg_views": 5850,
-  "posts": 1
- },
- {
-  "title": "@nefte_baza",
-  "avg_views": 5810,
-  "posts": 2
- },
- {
-  "title": "@evropar",
-  "avg_views": 5660,
   "posts": 19
  },
  {
-  "title": "@brussinf",
-  "avg_views": 5540,
-  "posts": 2
+  "title": "@minsk3",
+  "avg_views": 7050,
+  "posts": 15
  },
  {
-  "title": "@rybar_pacific",
-  "avg_views": 5490,
+  "title": "@navalnylivechannel",
+  "avg_views": 7000,
+  "posts": 1
+ },
+ {
+  "title": "@ponomarb1",
+  "avg_views": 6980,
   "posts": 9
  },
  {
-  "title": "@kompr",
-  "avg_views": 5370,
-  "posts": 7
- },
- {
-  "title": "@Godketing",
-  "avg_views": 5340,
+  "title": "@CITeam",
+  "avg_views": 6420,
   "posts": 6
  },
  {
-  "title": "@CITeam",
-  "avg_views": 5100,
-  "posts": 2
+  "title": "@mash_batash (уфа)",
+  "avg_views": 6205,
+  "posts": 8
+ },
+ {
+  "title": "@Hinshtein",
+  "avg_views": 6140,
+  "posts": 1
+ },
+ {
+  "title": "@SIL0VIKI",
+  "avg_views": 5990,
+  "posts": 24
+ },
+ {
+  "title": "@rianovostiAmerica",
+  "avg_views": 5960,
+  "posts": 35
+ },
+ {
+  "title": "@radiosvoboda",
+  "avg_views": 5920,
+  "posts": 46
+ },
+ {
+  "title": "@rybar_africa",
+  "avg_views": 5895,
+  "posts": 18
+ },
+ {
+  "title": "@brussinf",
+  "avg_views": 5895,
+  "posts": 4
+ },
+ {
+  "title": "@sotaproject",
+  "avg_views": 5885,
+  "posts": 42
+ },
+ {
+  "title": "@Agdchan",
+  "avg_views": 5705,
+  "posts": 12
+ },
+ {
+  "title": "@evropar",
+  "avg_views": 5510,
+  "posts": 20
  },
  {
   "title": "@ArkHelps",
-  "avg_views": 4835,
+  "avg_views": 5490,
+  "posts": 4
+ },
+ {
+  "title": "@faridaily24",
+  "avg_views": 5390,
+  "posts": 1
+ },
+ {
+  "title": "@rybar_pacific",
+  "avg_views": 5340,
+  "posts": 12
+ },
+ {
+  "title": "@nefte_baza",
+  "avg_views": 5135,
+  "posts": 6
+ },
+ {
+  "title": "@Godketing",
+  "avg_views": 5035,
+  "posts": 8
+ },
+ {
+  "title": "@teamnavalny",
+  "avg_views": 5005,
+  "posts": 4
+ },
+ {
+  "title": "@swodki",
+  "avg_views": 4925,
+  "posts": 40
+ },
+ {
+  "title": "@LIVfashionmag",
+  "avg_views": 4850,
+  "posts": 13
+ },
+ {
+  "title": "@ovdinfo",
+  "avg_views": 4655,
   "posts": 2
  },
  {
   "title": "@rybar_america",
-  "avg_views": 4750,
-  "posts": 8
- },
- {
-  "title": "@holodmedia",
-  "avg_views": 4610,
-  "posts": 3
+  "avg_views": 4655,
+  "posts": 10
  },
  {
   "title": "@yanastea",
-  "avg_views": 4470,
-  "posts": 8
+  "avg_views": 4270,
+  "posts": 3
  },
  {
-  "title": "@mscculture (мск)",
-  "avg_views": 4330,
-  "posts": 18
- },
- {
-  "title": "@pgo_gov_ua",
-  "avg_views": 4240,
-  "posts": 6
+  "title": "@kompr",
+  "avg_views": 4230,
+  "posts": 9
  },
  {
   "title": "@ntvnews",
-  "avg_views": 4220,
+  "avg_views": 4200,
   "posts": 55
  },
  {
-  "title": "@Belarust",
-  "avg_views": 4180,
-  "posts": 1
- },
- {
-  "title": "@balkanar",
-  "avg_views": 4010,
-  "posts": 11
- },
- {
-  "title": "@swodki",
-  "avg_views": 4000,
-  "posts": 51
- },
- {
-  "title": "@ovdinfo",
-  "avg_views": 3870,
-  "posts": 1
+  "title": "@mscculture (мск)",
+  "avg_views": 4095,
+  "posts": 18
  },
  {
   "title": "@idemmsk (мск)",
-  "avg_views": 3730,
+  "avg_views": 4030,
   "posts": 4
  },
  {
   "title": "@atesh_ua",
-  "avg_views": 3540,
-  "posts": 11
- },
- {
-  "title": "@fr_dispatch",
-  "avg_views": 3520,
-  "posts": 2
- },
- {
-  "title": "@fifthrepublic",
-  "avg_views": 3183,
-  "posts": 2
- },
- {
-  "title": "@chvk_wagnerr",
-  "avg_views": 3095,
-  "posts": 26
- },
- {
-  "title": "@misha_anufrienko",
-  "avg_views": 3080,
-  "posts": 5
- },
- {
-  "title": "@yoba_m",
-  "avg_views": 2670,
-  "posts": 14
- },
- {
-  "title": "@tassovkaru",
-  "avg_views": 2430,
-  "posts": 67
- },
- {
-  "title": "@mod_russia_en",
-  "avg_views": 2330,
-  "posts": 29
- },
- {
-  "title": "@DvtAdv",
-  "avg_views": 2330,
-  "posts": 3
- },
- {
-  "title": "@vottaktv",
-  "avg_views": 2155,
-  "posts": 58
- },
- {
-  "title": "@mos_daily (мск)",
-  "avg_views": 1995,
-  "posts": 10
- },
- {
-  "title": "@sledcom_press",
-  "avg_views": 1920,
-  "posts": 19
- },
- {
-  "title": "@poidem_moscow (мск)",
-  "avg_views": 1904,
-  "posts": 6
- },
- {
-  "title": "@horizontal_russia",
-  "avg_views": 1890,
-  "posts": 19
- },
- {
-  "title": "@shushannabest",
-  "avg_views": 1760,
-  "posts": 1
- },
- {
-  "title": "@Merkacheva",
-  "avg_views": 1690,
+  "avg_views": 3990,
   "posts": 8
  },
  {
-  "title": "@tv360",
-  "avg_views": 1670,
-  "posts": 66
+  "title": "@holodmedia",
+  "avg_views": 3960,
+  "posts": 7
  },
  {
-  "title": "@lukoilofficial",
-  "avg_views": 1640,
-  "posts": 1
- },
- {
-  "title": "@szao_news24 (мск)",
-  "avg_views": 1565,
-  "posts": 18
- },
- {
-  "title": "@WarDonbass",
-  "avg_views": 1500,
-  "posts": 36
+  "title": "@government_rus",
+  "avg_views": 3780,
+  "posts": 12
  },
  {
   "title": "@fsbach",
-  "avg_views": 1480,
+  "avg_views": 3690,
   "posts": 1
+ },
+ {
+  "title": "@balkanar",
+  "avg_views": 3585,
+  "posts": 10
+ },
+ {
+  "title": "@DvtAdv",
+  "avg_views": 3140,
+  "posts": 5
+ },
+ {
+  "title": "@balkanossiper",
+  "avg_views": 2960,
+  "posts": 6
+ },
+ {
+  "title": "@chvk_wagnerr",
+  "avg_views": 2930,
+  "posts": 26
+ },
+ {
+  "title": "@pgo_gov_ua",
+  "avg_views": 2630,
+  "posts": 9
+ },
+ {
+  "title": "@povorotnapravo",
+  "avg_views": 2550,
+  "posts": 3
+ },
+ {
+  "title": "@yoba_m",
+  "avg_views": 2530,
+  "posts": 15
+ },
+ {
+  "title": "@misha_anufrienko",
+  "avg_views": 2530,
+  "posts": 5
+ },
+ {
+  "title": "@MoscowExchangeOfficial",
+  "avg_views": 2485,
+  "posts": 2
+ },
+ {
+  "title": "@anon_prok",
+  "avg_views": 2480,
+  "posts": 2
+ },
+ {
+  "title": "@mos_daily (мск)",
+  "avg_views": 2390,
+  "posts": 9
+ },
+ {
+  "title": "@shushannabest",
+  "avg_views": 2310,
+  "posts": 2
+ },
+ {
+  "title": "@deptone",
+  "avg_views": 2265,
+  "posts": 8
+ },
+ {
+  "title": "@mod_russia_en",
+  "avg_views": 2200,
+  "posts": 29
+ },
+ {
+  "title": "@fr_dispatch",
+  "avg_views": 2040,
+  "posts": 4
+ },
+ {
+  "title": "@poidem_moscow (мск)",
+  "avg_views": 2039,
+  "posts": 6
+ },
+ {
+  "title": "@MID_Russia",
+  "avg_views": 1940,
+  "posts": 23
+ },
+ {
+  "title": "@tv360",
+  "avg_views": 1900,
+  "posts": 50
+ },
+ {
+  "title": "@vottaktv",
+  "avg_views": 1875,
+  "posts": 54
+ },
+ {
+  "title": "@horizontal_russia",
+  "avg_views": 1855,
+  "posts": 24
+ },
+ {
+  "title": "@lukoilofficial",
+  "avg_views": 1815,
+  "posts": 4
+ },
+ {
+  "title": "@WarDonbass",
+  "avg_views": 1810,
+  "posts": 26
+ },
+ {
+  "title": "@szao_news24 (мск)",
+  "avg_views": 1745,
+  "posts": 18
+ },
+ {
+  "title": "@sledcom_press",
+  "avg_views": 1680,
+  "posts": 32
+ },
+ {
+  "title": "@Merkacheva",
+  "avg_views": 1680,
+  "posts": 5
+ },
+ {
+  "title": "@tassovkaru",
+  "avg_views": 1470,
+  "posts": 57
  },
  {
   "title": "@ausnews_de",
@@ -696,237 +741,247 @@
  },
  {
   "title": "@MFARussia",
-  "avg_views": 1370,
-  "posts": 7
- },
- {
-  "title": "@granica046 (курск)",
-  "avg_views": 1360,
-  "posts": 3
- },
- {
-  "title": "@antifalivland",
-  "avg_views": 1310,
-  "posts": 10
- },
- {
-  "title": "@surf_noise1",
-  "avg_views": 1310,
-  "posts": 2
+  "avg_views": 1375,
+  "posts": 16
  },
  {
   "title": "@anon_prok_press",
-  "avg_views": 1240,
-  "posts": 7
+  "avg_views": 1275,
+  "posts": 12
  },
  {
-  "title": "@DONETSK_ZOV",
-  "avg_views": 1215,
-  "posts": 58
- },
- {
-  "title": "@deptone",
-  "avg_views": 1206,
-  "posts": 4
- },
- {
-  "title": "@PRO_biz_channel",
-  "avg_views": 1080,
-  "posts": 5
- },
- {
-  "title": "@MID_Russia",
-  "avg_views": 1070,
-  "posts": 17
+  "title": "@antifalivland",
+  "avg_views": 1175,
+  "posts": 12
  },
  {
   "title": "@italiano365telegram",
-  "avg_views": 1045,
-  "posts": 6
+  "avg_views": 1150,
+  "posts": 4
  },
  {
-  "title": "@sandrasahara",
-  "avg_views": 1040,
-  "posts": 2
+  "title": "@DONETSK_ZOV",
+  "avg_views": 1090,
+  "posts": 42
  },
  {
-  "title": "@zhest_rostov_161 (ростов)",
-  "avg_views": 990,
-  "posts": 35
+  "title": "@skmoscowgsu",
+  "avg_views": 1070,
+  "posts": 5
  },
  {
-  "title": "@ovdinfolive",
-  "avg_views": 988,
-  "posts": 14
+  "title": "@surf_noise1",
+  "avg_views": 1010,
+  "posts": 3
  },
  {
   "title": "@operobzoor",
-  "avg_views": 982,
+  "avg_views": 972,
   "posts": 6
  },
  {
-  "title": "@povorotnapravo",
-  "avg_views": 951,
+  "title": "@USEmbRussia",
+  "avg_views": 963,
+  "posts": 2
+ },
+ {
+  "title": "@PRO_biz_channel",
+  "avg_views": 923,
+  "posts": 5
+ },
+ {
+  "title": "@yaponskoe",
+  "avg_views": 919,
+  "posts": 4
+ },
+ {
+  "title": "@donbassr",
+  "avg_views": 877,
+  "posts": 56
+ },
+ {
+  "title": "@zhest_rostov_161 (ростов)",
+  "avg_views": 854,
+  "posts": 37
+ },
+ {
+  "title": "@sandrasahara",
+  "avg_views": 827,
+  "posts": 3
+ },
+ {
+  "title": "@pl_syrenka",
+  "avg_views": 807,
+  "posts": 4
+ },
+ {
+  "title": "@granica046 (курск)",
+  "avg_views": 782,
   "posts": 2
  },
  {
   "title": "@norgerussisk",
-  "avg_views": 944,
-  "posts": 5
+  "avg_views": 763,
+  "posts": 7
  },
  {
   "title": "@RepublicMag",
-  "avg_views": 943,
-  "posts": 1
- },
- {
-  "title": "@yaponskoe",
-  "avg_views": 898,
+  "avg_views": 733,
   "posts": 4
  },
  {
-  "title": "@skmoscowgsu",
-  "avg_views": 869,
-  "posts": 3
+  "title": "@procampusfrance",
+  "avg_views": 727,
+  "posts": 2
  },
  {
-  "title": "@donbassr",
-  "avg_views": 751,
-  "posts": 58
+  "title": "@KurskAnomalia (курск)",
+  "avg_views": 704,
+  "posts": 8
+ },
+ {
+  "title": "@ovdinfolive",
+  "avg_views": 680,
+  "posts": 29
  },
  {
   "title": "@zhest_moscoww (мск)",
-  "avg_views": 653,
+  "avg_views": 652,
   "posts": 17
  },
  {
   "title": "@chvkmedia",
-  "avg_views": 651,
-  "posts": 17
+  "avg_views": 606,
+  "posts": 20
  },
  {
-  "title": "@anon_prok",
-  "avg_views": 628,
+  "title": "@philologovo",
+  "avg_views": 576,
+  "posts": 4
+ },
+ {
+  "title": "@pezdicide",
+  "avg_views": 525,
   "posts": 1
  },
  {
-  "title": "@mariabutina",
-  "avg_views": 590,
-  "posts": 5
- },
- {
-  "title": "@navalnylivechannel",
-  "avg_views": 547,
-  "posts": 1
- },
- {
-  "title": "@glavpolit",
-  "avg_views": 477,
-  "posts": 1
- },
- {
-  "title": "@sergeymiheev",
-  "avg_views": 440,
-  "posts": 35
- },
- {
-  "title": "@tass_world",
-  "avg_views": 432,
-  "posts": 75
+  "title": "@gsuskmosobl",
+  "avg_views": 514,
+  "posts": 3
  },
  {
   "title": "@infocentrskrf",
-  "avg_views": 429,
-  "posts": 41
+  "avg_views": 500,
+  "posts": 35
  },
  {
-  "title": "@KurskAnomalia (курск)",
-  "avg_views": 395,
-  "posts": 5
+  "title": "@mariabutina",
+  "avg_views": 474,
+  "posts": 9
  },
  {
-  "title": "@USEmbRussia",
-  "avg_views": 382,
-  "posts": 1
+  "title": "@mediazona_by",
+  "avg_views": 468,
+  "posts": 7
+ },
+ {
+  "title": "@sergeymiheev",
+  "avg_views": 433,
+  "posts": 34
+ },
+ {
+  "title": "@tass_world",
+  "avg_views": 425,
+  "posts": 58
  },
  {
   "title": "@activatica",
-  "avg_views": 344,
+  "avg_views": 339,
   "posts": 37
  },
  {
   "title": "@ViaItaliana",
-  "avg_views": 322,
+  "avg_views": 336,
+  "posts": 2
+ },
+ {
+  "title": "@chernyx_di",
+  "avg_views": 319,
   "posts": 1
  },
  {
-  "title": "@rusledcom",
-  "avg_views": 295,
-  "posts": 9
+  "title": "@EmbUSA",
+  "avg_views": 293,
+  "posts": 8
  },
  {
   "title": "@tenipribaltiki",
-  "avg_views": 280,
+  "avg_views": 290,
   "posts": 34
  },
  {
-  "title": "@EmbUSA",
-  "avg_views": 278,
-  "posts": 7
+  "title": "@glavpolit",
+  "avg_views": 227,
+  "posts": 2
  },
  {
   "title": "@TheVoronezhCity (воронеж)",
   "avg_views": 221,
-  "posts": 7
+  "posts": 8
  },
  {
-  "title": "@kommersantvrn",
-  "avg_views": 171,
-  "posts": 7
+  "title": "@rusledcom",
+  "avg_views": 218,
+  "posts": 22
  },
  {
-  "title": "@mediazonalinks",
-  "avg_views": 135,
-  "posts": 7
+  "title": "@fifthrepublic",
+  "avg_views": 208,
+  "posts": 2
  },
  {
-  "title": "@mediazona_by",
-  "avg_views": 127,
+  "title": "@francediplomatie",
+  "avg_views": 206,
   "posts": 1
  },
  {
+  "title": "@kommersantvrn",
+  "avg_views": 176,
+  "posts": 26
+ },
+ {
   "title": "@theEKBcity (екб)",
-  "avg_views": 123,
+  "avg_views": 148,
   "posts": 12
  },
  {
   "title": "@kochka_lv",
-  "avg_views": 82,
-  "posts": 55
+  "avg_views": 130,
+  "posts": 49
  },
  {
-  "title": "@philologovo",
-  "avg_views": 80,
-  "posts": 10
- },
- {
-  "title": "@skrkursk",
-  "avg_views": 79,
-  "posts": 1
- },
- {
-  "title": "@node_of_time_fr",
-  "avg_views": 69,
-  "posts": 33
- },
- {
-  "title": "@kurskpressa (курск)",
-  "avg_views": 65,
-  "posts": 17
+  "title": "@mediazonalinks",
+  "avg_views": 112,
+  "posts": 23
  },
  {
   "title": "@bobrovighor",
-  "avg_views": 62,
+  "avg_views": 81,
   "posts": 2
+ },
+ {
+  "title": "@kurskpressa (курск)",
+  "avg_views": 74,
+  "posts": 12
+ },
+ {
+  "title": "@node_of_time_fr",
+  "avg_views": 65,
+  "posts": 29
+ },
+ {
+  "title": "@skrkursk",
+  "avg_views": 43,
+  "posts": 5
  }
 ]
