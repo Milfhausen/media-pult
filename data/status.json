@@ -1,1818 +1,1748 @@
 {
- "generated_at": "2026-12-21T02:01:30Z",
+ "generated_at": "2026-12-21T08:51:49Z",
  "sources": [
-  {
-   "name": "Google News: главное",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:30Z"
-  },
-  {
-   "name": "Google News: «UK pensioners tax»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=UK+pensioners+tax+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:32Z"
-  },
-  {
-   "name": "Google News: «council fines UK»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=council+fines+UK+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:33Z"
-  },
-  {
-   "name": "Google News: «Ukrainians UK visa»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Ukrainians+UK+visa+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:33Z"
-  },
-  {
-   "name": "Google News: «UK army chief war»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=UK+army+chief+war+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:34Z"
-  },
-  {
-   "name": "Google News: «EU sanctions Russia»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EU+sanctions+Russia+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:36Z"
-  },
-  {
-   "name": "Google News: «phone theft London»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=phone+theft+London+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:37Z"
-  },
-  {
-   "name": "Google News: «free speech arrest UK»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=free+speech+arrest+UK+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:37Z"
-  },
-  {
-   "name": "Google News: «Kaliningrad NATO»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Kaliningrad+NATO+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:39Z"
-  },
-  {
-   "name": "Google News: «taxpayers money wasted UK»",
-   "ok": false,
-   "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=taxpayers+money+wasted+UK+when%3A1d&hl=en-GB&gl=GB&ceid=GB:en",
-   "at": "2026-12-21T02:01:40Z"
-  },
   {
    "name": "Google News",
    "ok": true,
-   "count": 384,
+   "count": 574,
    "error": null,
-   "at": "2026-12-21T02:01:40Z"
+   "at": "2026-12-21T08:51:58Z"
   },
   {
    "name": "RSS: BBC News",
    "ok": true,
-   "count": 35,
+   "count": 36,
    "error": null,
-   "at": "2026-12-21T02:01:40Z"
+   "at": "2026-12-21T08:51:58Z"
   },
   {
    "name": "RSS: BBC News",
    "ok": true,
    "count": 22,
    "error": null,
-   "at": "2026-12-21T02:01:40Z"
+   "at": "2026-12-21T08:51:58Z"
   },
   {
    "name": "RSS: The Guardian (через Google News)",
    "ok": true,
    "count": 100,
    "error": null,
-   "at": "2026-12-21T02:01:41Z"
+   "at": "2026-12-21T08:51:59Z"
   },
   {
    "name": "RSS: The Guardian",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/europe-news/rss",
-   "at": "2026-12-21T02:01:41Z"
+   "at": "2026-12-21T08:51:59Z"
   },
   {
    "name": "RSS: Sky News",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:01:41Z"
+   "at": "2026-12-21T08:51:59Z"
   },
   {
    "name": "RSS: Daily Mail",
    "ok": true,
    "count": 150,
    "error": null,
-   "at": "2026-12-21T02:01:44Z"
+   "at": "2026-12-21T08:52:03Z"
   },
   {
    "name": "RSS: The Telegraph",
    "ok": true,
    "count": 120,
    "error": null,
-   "at": "2026-12-21T02:01:44Z"
+   "at": "2026-12-21T08:52:03Z"
   },
   {
    "name": "RSS: GB News",
    "ok": true,
    "count": 30,
    "error": null,
-   "at": "2026-12-21T02:01:45Z"
+   "at": "2026-12-21T08:52:04Z"
   },
   {
    "name": "RSS: The Independent",
    "ok": true,
-   "count": 30,
+   "count": 33,
    "error": null,
-   "at": "2026-12-21T02:01:45Z"
+   "at": "2026-12-21T08:52:04Z"
   },
   {
    "name": "RSS: Politico Europe",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:01:45Z"
+   "at": "2026-12-21T08:52:04Z"
   },
   {
    "name": "RSS: Reuters",
    "ok": true,
-   "count": 99,
+   "count": 100,
    "error": null,
-   "at": "2026-12-21T02:01:45Z"
+   "at": "2026-12-21T08:52:04Z"
   },
   {
    "name": "RSS: Euronews",
    "ok": true,
    "count": 50,
    "error": null,
-   "at": "2026-12-21T02:01:46Z"
+   "at": "2026-12-21T08:52:04Z"
   },
   {
    "name": "RSS: DW",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:01:49Z"
+   "at": "2026-12-21T08:52:05Z"
   },
   {
    "name": "RSS: The Sun",
    "ok": true,
    "count": 30,
    "error": null,
-   "at": "2026-12-21T02:01:49Z"
+   "at": "2026-12-21T08:52:05Z"
   },
   {
    "name": "RSS: Daily Express",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:01:50Z"
+   "at": "2026-12-21T08:52:06Z"
   },
   {
    "name": "RSS: Evening Standard",
    "ok": true,
-   "count": 38,
+   "count": 40,
    "error": null,
-   "at": "2026-12-21T02:01:50Z"
+   "at": "2026-12-21T08:52:06Z"
   },
   {
    "name": "RSS: Remix News",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:01:51Z"
+   "at": "2026-12-21T08:52:06Z"
   },
   {
    "name": "RSS: Brussels Signal",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:01:51Z"
+   "at": "2026-12-21T08:52:07Z"
   },
   {
    "name": "RSS: France 24",
    "ok": true,
    "count": 30,
    "error": null,
-   "at": "2026-12-21T02:01:51Z"
+   "at": "2026-12-21T08:52:07Z"
   },
   {
    "name": "RSS изданий",
    "ok": true,
-   "count": 806,
+   "count": 813,
    "error": null,
-   "at": "2026-12-21T02:01:51Z"
+   "at": "2026-12-21T08:52:07Z"
   },
   {
    "name": "Reddit r/unitedkingdom",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/unitedkingdom/top.json?t=day&limit=25&raw_json=1 / RSS: 404 Client Error: Not Found for url: https://www.reddit.com/r/unitedkingdom/top/.rss",
-   "at": "2026-12-21T02:01:52Z"
+   "at": "2026-12-21T08:52:07Z"
   },
   {
    "name": "Reddit r/ukpolitics",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/ukpolitics/top.json?t=day&limit=25&raw_json=1 / RSS: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/ukpolitics/top/.r",
-   "at": "2026-12-21T02:01:52Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Reddit r/london",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/london/top.json?t=day&limit=25&raw_json=1 / RSS: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/london/top/.rss?t=day",
-   "at": "2026-12-21T02:01:52Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Reddit r/europe",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/europe/top.json?t=day&limit=25&raw_json=1 / RSS: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/europe/top/.rss?t=day",
-   "at": "2026-12-21T02:01:52Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Reddit r/CasualUK",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/CasualUK/top.json?t=day&limit=25&raw_json=1 / RSS: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/CasualUK/top/.rss?t",
-   "at": "2026-12-21T02:01:52Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Reddit r/ukraine",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/ukraine/top.json?t=day&limit=25&raw_json=1 / RSS: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/ukraine/top/.rss?t=d",
-   "at": "2026-12-21T02:01:52Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Reddit r/europeanunion",
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/europeanunion/top.json?t=day&limit=25&raw_json=1 / RSS: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/europeanunion/",
-   "at": "2026-12-21T02:01:53Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Reddit",
    "ok": false,
    "count": 0,
    "error": "Reddit не ответил ни по одному сабреддиту",
-   "at": "2026-12-21T02:01:53Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Google Trends",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:01:53Z"
+   "at": "2026-12-21T08:52:08Z"
   },
   {
    "name": "Telegram: Ateo Breaking",
    "ok": true,
-   "count": 13,
+   "count": 7,
    "error": null,
-   "at": "2026-12-21T02:01:53Z"
+   "at": "2026-12-21T08:52:09Z"
   },
   {
    "name": "Telegram: @tass_world",
    "ok": true,
-   "count": 17,
+   "count": 20,
    "error": null,
-   "at": "2026-12-21T02:01:55Z"
+   "at": "2026-12-21T08:52:10Z"
   },
   {
    "name": "Telegram: @ostorozhno_novosti",
    "ok": true,
-   "count": 10,
+   "count": 14,
    "error": null,
-   "at": "2026-12-21T02:01:55Z"
+   "at": "2026-12-21T08:52:12Z"
   },
   {
    "name": "Telegram: SVTV NEWS",
    "ok": true,
-   "count": 20,
+   "count": 18,
    "error": null,
-   "at": "2026-12-21T02:01:57Z"
+   "at": "2026-12-21T08:52:13Z"
   },
   {
    "name": "Telegram: @meduza_news",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:01:57Z"
+   "at": "2026-12-21T08:52:14Z"
   },
   {
    "name": "Telegram: @rbc_news",
    "ok": true,
-   "count": 20,
+   "count": 18,
    "error": null,
-   "at": "2026-12-21T02:01:58Z"
+   "at": "2026-12-21T08:52:15Z"
   },
   {
    "name": "Telegram: @MID_Russia",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null,
-   "at": "2026-12-21T02:01:59Z"
+   "at": "2026-12-21T08:52:17Z"
   },
   {
    "name": "Telegram: @tassovkaru",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:02:00Z"
+   "at": "2026-12-21T08:52:18Z"
   },
   {
    "name": "Telegram: @radiosvoboda",
    "ok": true,
-   "count": 20,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:02:01Z"
+   "at": "2026-12-21T08:52:19Z"
   },
   {
    "name": "Telegram: @bbbreaking",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:02Z"
+   "at": "2026-12-21T08:52:20Z"
   },
   {
    "name": "Telegram: @svidkultobmen",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:02:03Z"
+   "at": "2026-12-21T08:52:21Z"
   },
   {
    "name": "Telegram: @bazabazon",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null,
-   "at": "2026-12-21T02:02:04Z"
+   "at": "2026-12-21T08:52:22Z"
   },
   {
    "name": "Telegram: @topor",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:02:05Z"
+   "at": "2026-12-21T08:52:23Z"
   },
   {
    "name": "Telegram: @MariaVladimirovnaZakharova",
    "ok": true,
    "count": 5,
    "error": null,
-   "at": "2026-12-21T02:02:06Z"
+   "at": "2026-12-21T08:52:24Z"
   },
   {
    "name": "Telegram: @shot_shot",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null,
-   "at": "2026-12-21T02:02:07Z"
+   "at": "2026-12-21T08:52:26Z"
   },
   {
    "name": "Telegram: @mod_russia_en",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:09Z"
+   "at": "2026-12-21T08:52:27Z"
   },
   {
    "name": "Telegram: Топор Live",
    "ok": true,
-   "count": 18,
+   "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:10Z"
+   "at": "2026-12-21T08:52:28Z"
   },
   {
    "name": "Telegram: @bbcrussian",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:11Z"
+   "at": "2026-12-21T08:52:29Z"
   },
   {
    "name": "Telegram: @dwglavnoe",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:12Z"
+   "at": "2026-12-21T08:52:30Z"
   },
   {
    "name": "Telegram: @kommersant",
    "ok": true,
-   "count": 17,
+   "count": 19,
    "error": null,
-   "at": "2026-12-21T02:02:13Z"
+   "at": "2026-12-21T08:52:31Z"
   },
   {
    "name": "Telegram: @theinsider",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:02:14Z"
+   "at": "2026-12-21T08:52:32Z"
   },
   {
    "name": "Telegram: @ntvnews",
    "ok": true,
-   "count": 19,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:02:15Z"
+   "at": "2026-12-21T08:52:34Z"
   },
   {
    "name": "Telegram: @chtddd",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:02:16Z"
+   "at": "2026-12-21T08:52:35Z"
   },
   {
    "name": "Telegram: RT на русском",
    "ok": false,
    "count": 0,
    "error": "пусто",
-   "at": "2026-12-21T02:02:17Z"
+   "at": "2026-12-21T08:52:36Z"
   },
   {
    "name": "Telegram: @readovkanews",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:02:18Z"
+   "at": "2026-12-21T08:52:37Z"
   },
   {
    "name": "Telegram: @ru4chan",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": null,
-   "at": "2026-12-21T02:02:19Z"
+   "at": "2026-12-21T08:52:38Z"
   },
   {
    "name": "Telegram: @MFARussia",
    "ok": true,
    "count": 6,
    "error": null,
-   "at": "2026-12-21T02:02:20Z"
+   "at": "2026-12-21T08:52:39Z"
   },
   {
    "name": "Telegram: @ArkHelps",
    "ok": true,
    "count": 7,
    "error": null,
-   "at": "2026-12-21T02:02:21Z"
+   "at": "2026-12-21T08:52:41Z"
   },
   {
    "name": "Telegram: @mash",
    "ok": true,
-   "count": 15,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:02:22Z"
+   "at": "2026-12-21T08:52:42Z"
   },
   {
    "name": "Telegram: @emigriceps",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:23Z"
+   "at": "2026-12-21T08:52:44Z"
   },
   {
    "name": "Telegram: @special_authors",
    "ok": false,
    "count": 0,
    "error": "пусто",
-   "at": "2026-12-21T02:02:24Z"
+   "at": "2026-12-21T08:52:45Z"
   },
   {
    "name": "Telegram: @ViaItaliana",
    "ok": true,
    "count": 6,
    "error": null,
-   "at": "2026-12-21T02:02:25Z"
+   "at": "2026-12-21T08:52:46Z"
   },
   {
    "name": "Telegram: @italiano365telegram",
    "ok": true,
    "count": 14,
    "error": null,
-   "at": "2026-12-21T02:02:26Z"
+   "at": "2026-12-21T08:52:47Z"
   },
   {
    "name": "Telegram: @node_of_time_fr",
    "ok": true,
-   "count": 15,
+   "count": 11,
    "error": null,
-   "at": "2026-12-21T02:02:27Z"
+   "at": "2026-12-21T08:52:48Z"
   },
   {
    "name": "Telegram: @francediplomatie",
    "ok": true,
    "count": 16,
    "error": null,
-   "at": "2026-12-21T02:02:28Z"
+   "at": "2026-12-21T08:52:49Z"
   },
   {
    "name": "Telegram: @philologovo",
    "ok": true,
    "count": 9,
    "error": null,
-   "at": "2026-12-21T02:02:30Z"
+   "at": "2026-12-21T08:52:50Z"
   },
   {
    "name": "Telegram: @fifthrepublic",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:02:31Z"
+   "at": "2026-12-21T08:52:51Z"
   },
   {
    "name": "Telegram: @fr_dispatch",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:02:32Z"
+   "at": "2026-12-21T08:52:52Z"
   },
   {
    "name": "Telegram: @procampusfrance",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:02:33Z"
+   "at": "2026-12-21T08:52:54Z"
   },
   {
    "name": "Telegram: @yanastea",
    "ok": true,
    "count": 9,
    "error": null,
-   "at": "2026-12-21T02:02:34Z"
+   "at": "2026-12-21T08:52:55Z"
   },
   {
    "name": "Telegram: @wrenjapan",
    "ok": true,
    "count": 11,
    "error": null,
-   "at": "2026-12-21T02:02:35Z"
+   "at": "2026-12-21T08:52:56Z"
   },
   {
    "name": "Telegram: @yaponskoe",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null,
-   "at": "2026-12-21T02:02:36Z"
+   "at": "2026-12-21T08:52:57Z"
   },
   {
    "name": "Telegram: @antifalivland",
    "ok": true,
    "count": 15,
    "error": null,
-   "at": "2026-12-21T02:02:37Z"
+   "at": "2026-12-21T08:52:59Z"
   },
   {
    "name": "Telegram: @tenipribaltiki",
    "ok": true,
-   "count": 20,
+   "count": 11,
    "error": null,
-   "at": "2026-12-21T02:02:38Z"
+   "at": "2026-12-21T08:53:00Z"
   },
   {
    "name": "Telegram: @pl_syrenka",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:02:39Z"
+   "at": "2026-12-21T08:53:02Z"
   },
   {
    "name": "Telegram: @USEmbRussia",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:02:40Z"
+   "at": "2026-12-21T08:53:03Z"
   },
   {
    "name": "Telegram: @EmbUSA",
    "ok": true,
    "count": 9,
    "error": null,
-   "at": "2026-12-21T02:02:41Z"
+   "at": "2026-12-21T08:53:04Z"
   },
   {
    "name": "Telegram: @rianovostiAmerica",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:42Z"
+   "at": "2026-12-21T08:53:05Z"
   },
   {
    "name": "Telegram: @insiderUKR",
    "ok": true,
-   "count": 13,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:02:43Z"
+   "at": "2026-12-21T08:53:06Z"
   },
   {
    "name": "Telegram: @pgo_gov_ua",
    "ok": true,
-   "count": 7,
+   "count": 9,
    "error": null,
-   "at": "2026-12-21T02:02:44Z"
+   "at": "2026-12-21T08:53:07Z"
   },
   {
    "name": "Telegram: @uniannet",
    "ok": true,
-   "count": 20,
+   "count": 14,
    "error": null,
-   "at": "2026-12-21T02:02:45Z"
+   "at": "2026-12-21T08:53:08Z"
   },
   {
    "name": "Telegram: @truexanewsua",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:02:46Z"
+   "at": "2026-12-21T08:53:10Z"
   },
   {
    "name": "Telegram: @balkanossiper",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:47Z"
+   "at": "2026-12-21T08:53:11Z"
   },
   {
    "name": "Telegram: @balkanar",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:02:48Z"
+   "at": "2026-12-21T08:53:12Z"
   },
   {
    "name": "Telegram: @kochka_lv",
    "ok": true,
-   "count": 18,
+   "count": 9,
    "error": null,
-   "at": "2026-12-21T02:02:49Z"
+   "at": "2026-12-21T08:53:13Z"
   },
   {
    "name": "Telegram: @norgerussisk",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:02:51Z"
+   "at": "2026-12-21T08:53:14Z"
   },
   {
    "name": "Telegram: @Belarust",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:51Z"
+   "at": "2026-12-21T08:53:16Z"
   },
   {
    "name": "Telegram: @mediazona_by",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:52Z"
+   "at": "2026-12-21T08:53:17Z"
   },
   {
    "name": "Telegram: @minsk3",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:02:53Z"
+   "at": "2026-12-21T08:53:18Z"
   },
   {
    "name": "Telegram: @minskinter",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null,
-   "at": "2026-12-21T02:02:55Z"
+   "at": "2026-12-21T08:53:19Z"
   },
   {
    "name": "Telegram: @moscow360new (мск)",
    "ok": true,
-   "count": 16,
+   "count": 20,
    "error": null,
-   "at": "2026-12-21T02:02:56Z"
+   "at": "2026-12-21T08:53:20Z"
   },
   {
    "name": "Telegram: @msk_live (мск)",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "error": null,
-   "at": "2026-12-21T02:02:57Z"
+   "at": "2026-12-21T08:53:22Z"
   },
   {
    "name": "Telegram: @live_piter (спб)",
    "ok": true,
-   "count": 14,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:02:58Z"
+   "at": "2026-12-21T08:53:23Z"
   },
   {
    "name": "Telegram: @government_rus",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null,
-   "at": "2026-12-21T02:02:59Z"
+   "at": "2026-12-21T08:53:24Z"
   },
   {
    "name": "Telegram: @belgorod_life (белгород)",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:00Z"
+   "at": "2026-12-21T08:53:25Z"
   },
   {
    "name": "Telegram: @Kursk_tut (курск)",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:01Z"
+   "at": "2026-12-21T08:53:26Z"
   },
   {
    "name": "Telegram: @mash_batash (уфа)",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:03:02Z"
+   "at": "2026-12-21T08:53:28Z"
   },
   {
    "name": "Telegram: @granica046 (курск)",
    "ok": true,
    "count": 14,
    "error": null,
-   "at": "2026-12-21T02:03:03Z"
+   "at": "2026-12-21T08:53:29Z"
   },
   {
    "name": "Telegram: @belgorod01 (белгород)",
    "ok": true,
-   "count": 11,
+   "count": 7,
    "error": null,
-   "at": "2026-12-21T02:03:04Z"
+   "at": "2026-12-21T08:53:30Z"
   },
   {
    "name": "Telegram: @poidem_moscow (мск)",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null,
-   "at": "2026-12-21T02:03:05Z"
+   "at": "2026-12-21T08:53:32Z"
   },
   {
    "name": "Telegram: @russicaRU",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:06Z"
+   "at": "2026-12-21T08:53:33Z"
   },
   {
    "name": "Telegram: @theEKBcity (екб)",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": null,
-   "at": "2026-12-21T02:03:07Z"
+   "at": "2026-12-21T08:53:34Z"
   },
   {
    "name": "Telegram: @zhest_moscoww (мск)",
    "ok": true,
-   "count": 15,
+   "count": 12,
    "error": null,
-   "at": "2026-12-21T02:03:08Z"
+   "at": "2026-12-21T08:53:35Z"
   },
   {
    "name": "Telegram: @kurskpressa (курск)",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null,
-   "at": "2026-12-21T02:03:09Z"
+   "at": "2026-12-21T08:53:36Z"
   },
   {
    "name": "Telegram: @TheVoronezhCity (воронеж)",
    "ok": true,
    "count": 16,
    "error": null,
-   "at": "2026-12-21T02:03:10Z"
+   "at": "2026-12-21T08:53:37Z"
   },
   {
    "name": "Telegram: @rostov0 (ростов)",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:03:12Z"
+   "at": "2026-12-21T08:53:38Z"
   },
   {
    "name": "Telegram: @idemmsk (мск)",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null,
-   "at": "2026-12-21T02:03:12Z"
+   "at": "2026-12-21T08:53:39Z"
   },
   {
    "name": "Telegram: @ostorozhno_moskva",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:03:14Z"
+   "at": "2026-12-21T08:53:40Z"
   },
   {
    "name": "Telegram: @infocentrskrf",
    "ok": true,
-   "count": 15,
+   "count": 18,
    "error": null,
-   "at": "2026-12-21T02:03:15Z"
+   "at": "2026-12-21T08:53:42Z"
   },
   {
    "name": "Telegram: @mscculture (мск)",
    "ok": true,
-   "count": 18,
+   "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:16Z"
+   "at": "2026-12-21T08:53:43Z"
   },
   {
    "name": "Telegram: @fontankaspb (спб)",
    "ok": true,
-   "count": 10,
+   "count": 12,
    "error": null,
-   "at": "2026-12-21T02:03:17Z"
+   "at": "2026-12-21T08:53:44Z"
   },
   {
    "name": "Telegram: @zhest_rostov_161 (ростов)",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:03:18Z"
+   "at": "2026-12-21T08:53:45Z"
   },
   {
    "name": "Telegram: @mos_daily (мск)",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null,
-   "at": "2026-12-21T02:03:19Z"
+   "at": "2026-12-21T08:53:46Z"
   },
   {
    "name": "Telegram: @szao_news24 (мск)",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:03:20Z"
+   "at": "2026-12-21T08:53:47Z"
   },
   {
    "name": "Telegram: @KurskAnomalia (курск)",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": null,
-   "at": "2026-12-21T02:03:21Z"
+   "at": "2026-12-21T08:53:48Z"
   },
   {
    "name": "Telegram: @ausnews_de",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:22Z"
+   "at": "2026-12-21T08:53:49Z"
   },
   {
    "name": "Telegram: @neuesausrussland",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:03:23Z"
+   "at": "2026-12-21T08:53:50Z"
   },
   {
    "name": "Telegram: @CITeam",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:24Z"
+   "at": "2026-12-21T08:53:52Z"
   },
   {
    "name": "Telegram: @rhymestg",
    "ok": true,
-   "count": 11,
+   "count": 13,
    "error": null,
-   "at": "2026-12-21T02:03:25Z"
+   "at": "2026-12-21T08:53:53Z"
   },
   {
    "name": "Telegram: @tass_agency",
    "ok": true,
-   "count": 17,
+   "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:28Z"
+   "at": "2026-12-21T08:53:54Z"
   },
   {
    "name": "Telegram: @ejdailyru",
    "ok": true,
-   "count": 20,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:03:29Z"
+   "at": "2026-12-21T08:53:55Z"
   },
   {
    "name": "Telegram: @holodmedia",
    "ok": true,
    "count": 8,
    "error": null,
-   "at": "2026-12-21T02:03:30Z"
+   "at": "2026-12-21T08:53:56Z"
   },
   {
    "name": "Telegram: @meduzalive",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:31Z"
+   "at": "2026-12-21T08:53:57Z"
   },
   {
    "name": "Telegram: @povorotnapravo",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:03:32Z"
+   "at": "2026-12-21T08:53:58Z"
   },
   {
    "name": "Telegram: @Lepragram",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:03:33Z"
+   "at": "2026-12-21T08:53:59Z"
   },
   {
    "name": "Telegram: @LIVfashionmag",
    "ok": true,
-   "count": 7,
+   "count": 4,
    "error": null,
-   "at": "2026-12-21T02:03:34Z"
+   "at": "2026-12-21T08:54:00Z"
   },
   {
    "name": "Telegram: @dvachannel",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:03:35Z"
+   "at": "2026-12-21T08:54:01Z"
   },
   {
    "name": "Telegram: @sledcom_press",
    "ok": true,
-   "count": 19,
+   "count": 12,
    "error": null,
-   "at": "2026-12-21T02:03:36Z"
+   "at": "2026-12-21T08:54:02Z"
   },
   {
    "name": "Telegram: @opersvodki",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:03:37Z"
+   "at": "2026-12-21T08:54:03Z"
   },
   {
    "name": "Telegram: @chvk_wagnerr",
    "ok": true,
    "count": 13,
    "error": null,
-   "at": "2026-12-21T02:03:38Z"
+   "at": "2026-12-21T08:54:05Z"
   },
   {
    "name": "Telegram: @DONETSK_ZOV",
    "ok": true,
-   "count": 12,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:03:39Z"
+   "at": "2026-12-21T08:54:06Z"
   },
   {
    "name": "Telegram: @rybar",
    "ok": true,
    "count": 13,
    "error": null,
-   "at": "2026-12-21T02:03:40Z"
+   "at": "2026-12-21T08:54:07Z"
   },
   {
    "name": "Telegram: @mod_russia",
    "ok": true,
-   "count": 12,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:03:41Z"
+   "at": "2026-12-21T08:54:08Z"
   },
   {
    "name": "Telegram: @mediazzzona",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": null,
-   "at": "2026-12-21T02:03:42Z"
+   "at": "2026-12-21T08:54:09Z"
   },
   {
    "name": "Telegram: @ilyaraevskiyalive",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:03:44Z"
+   "at": "2026-12-21T08:54:11Z"
   },
   {
    "name": "Telegram: @thebell_io",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:45Z"
+   "at": "2026-12-21T08:54:12Z"
   },
   {
    "name": "Telegram: @mediazona_exclusive",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:46Z"
+   "at": "2026-12-21T08:54:13Z"
   },
   {
    "name": "Telegram: @sotaproject",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:03:47Z"
+   "at": "2026-12-21T08:54:14Z"
   },
   {
    "name": "Telegram: @deptone",
    "ok": true,
-   "count": 8,
+   "count": 10,
    "error": null,
-   "at": "2026-12-21T02:03:48Z"
+   "at": "2026-12-21T08:54:15Z"
   },
   {
    "name": "Telegram: @novosti_russia360",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:49Z"
+   "at": "2026-12-21T08:54:16Z"
   },
   {
    "name": "Telegram: @swodki",
    "ok": true,
-   "count": 15,
+   "count": 11,
    "error": null,
-   "at": "2026-12-21T02:03:50Z"
+   "at": "2026-12-21T08:54:17Z"
   },
   {
    "name": "Telegram: @yoba_m",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:03:51Z"
+   "at": "2026-12-21T08:54:18Z"
   },
   {
    "name": "Telegram: @rusledcom",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:52Z"
+   "at": "2026-12-21T08:54:19Z"
   },
   {
    "name": "Telegram: @kompr",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:03:53Z"
+   "at": "2026-12-21T08:54:20Z"
   },
   {
    "name": "Telegram: @WarDonbass",
    "ok": true,
-   "count": 12,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:03:54Z"
+   "at": "2026-12-21T08:54:21Z"
   },
   {
    "name": "Telegram: @atesh_ua",
    "ok": true,
-   "count": 19,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:03:55Z"
+   "at": "2026-12-21T08:54:22Z"
   },
   {
    "name": "Telegram: @operobzoor",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:03:56Z"
+   "at": "2026-12-21T08:54:24Z"
   },
   {
    "name": "Telegram: @staraya",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:03:57Z"
+   "at": "2026-12-21T08:54:25Z"
   },
   {
    "name": "Telegram: @PlushevChannel",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:03:58Z"
+   "at": "2026-12-21T08:54:26Z"
   },
   {
    "name": "Telegram: @SIL0VIKI",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:03:59Z"
+   "at": "2026-12-21T08:54:27Z"
   },
   {
    "name": "Telegram: @infantmilitario",
    "ok": true,
-   "count": 18,
+   "count": 10,
    "error": null,
-   "at": "2026-12-21T02:04:00Z"
+   "at": "2026-12-21T08:54:28Z"
   },
   {
    "name": "Telegram: @ovdinfolive",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:01Z"
+   "at": "2026-12-21T08:54:29Z"
   },
   {
    "name": "Telegram: @ru2ch",
    "ok": true,
-   "count": 12,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:04:01Z"
+   "at": "2026-12-21T08:54:30Z"
   },
   {
    "name": "Telegram: @tv360",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:02Z"
+   "at": "2026-12-21T08:54:31Z"
   },
   {
    "name": "Telegram: Ateo Breaking",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:03Z"
+   "at": "2026-12-21T08:54:32Z"
   },
   {
    "name": "Telegram: @Sladkov_plus",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:04Z"
+   "at": "2026-12-21T08:54:33Z"
   },
   {
    "name": "Telegram: @rybar_africa",
    "ok": true,
    "count": 13,
    "error": null,
-   "at": "2026-12-21T02:04:05Z"
+   "at": "2026-12-21T08:54:35Z"
   },
   {
    "name": "Telegram: @vottaktv",
    "ok": true,
    "count": 11,
    "error": null,
-   "at": "2026-12-21T02:04:06Z"
+   "at": "2026-12-21T08:54:36Z"
   },
   {
    "name": "Telegram: @ekaterina_mizulina",
    "ok": true,
    "count": 7,
    "error": null,
-   "at": "2026-12-21T02:04:07Z"
+   "at": "2026-12-21T08:54:37Z"
   },
   {
    "name": "Telegram: @pikabu",
    "ok": true,
    "count": 13,
    "error": null,
-   "at": "2026-12-21T02:04:08Z"
+   "at": "2026-12-21T08:54:38Z"
   },
   {
    "name": "Telegram: @chvkmedia",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:04:10Z"
+   "at": "2026-12-21T08:54:39Z"
   },
   {
    "name": "Telegram: @currenttime",
    "ok": true,
-   "count": 20,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:04:10Z"
+   "at": "2026-12-21T08:54:40Z"
   },
   {
    "name": "Telegram: @glavpolit",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:04:12Z"
+   "at": "2026-12-21T08:54:41Z"
   },
   {
    "name": "Telegram: @bobrovighor",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:13Z"
+   "at": "2026-12-21T08:54:43Z"
   },
   {
    "name": "Telegram: @horizontal_russia",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:04:14Z"
+   "at": "2026-12-21T08:54:44Z"
   },
   {
    "name": "Telegram: @iron_feliks",
    "ok": true,
-   "count": 12,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:15Z"
+   "at": "2026-12-21T08:54:45Z"
   },
   {
    "name": "Telegram: @infomoscow24",
    "ok": true,
-   "count": 11,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:16Z"
+   "at": "2026-12-21T08:54:46Z"
   },
   {
    "name": "Telegram: @rlz_the_kraken",
    "ok": true,
    "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:17Z"
+   "at": "2026-12-21T08:54:48Z"
   },
   {
    "name": "Telegram: @mig41",
    "ok": true,
-   "count": 17,
+   "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:18Z"
+   "at": "2026-12-21T08:54:49Z"
   },
   {
    "name": "Telegram: @activatica",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:19Z"
+   "at": "2026-12-21T08:54:50Z"
   },
   {
    "name": "Telegram: @Hinshtein",
    "ok": true,
    "count": 7,
    "error": null,
-   "at": "2026-12-21T02:04:20Z"
+   "at": "2026-12-21T08:54:51Z"
   },
   {
    "name": "Telegram: @yurydud",
    "ok": true,
    "count": 8,
    "error": null,
-   "at": "2026-12-21T02:04:21Z"
+   "at": "2026-12-21T08:54:52Z"
   },
   {
    "name": "Telegram: @newsmoscow",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:22Z"
+   "at": "2026-12-21T08:54:53Z"
   },
   {
    "name": "Telegram: @itsreallynot",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:23Z"
+   "at": "2026-12-21T08:54:55Z"
   },
   {
    "name": "Telegram: @RVvoenkor",
    "ok": true,
-   "count": 17,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:25Z"
+   "at": "2026-12-21T08:54:56Z"
   },
   {
    "name": "Telegram: @vadresah",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:26Z"
+   "at": "2026-12-21T08:54:57Z"
   },
   {
    "name": "Telegram: @informburo_sfd",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:27Z"
+   "at": "2026-12-21T08:54:58Z"
   },
   {
    "name": "Telegram: @donbassr",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:28Z"
+   "at": "2026-12-21T08:54:59Z"
   },
   {
    "name": "Telegram: @ovdinfo",
    "ok": true,
    "count": 9,
    "error": null,
-   "at": "2026-12-21T02:04:28Z"
+   "at": "2026-12-21T08:55:00Z"
   },
   {
    "name": "Telegram: @teamnavalny",
    "ok": true,
    "count": 13,
    "error": null,
-   "at": "2026-12-21T02:04:29Z"
+   "at": "2026-12-21T08:55:01Z"
   },
   {
    "name": "Telegram: @mariabutina",
    "ok": true,
    "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:31Z"
+   "at": "2026-12-21T08:55:02Z"
   },
   {
    "name": "Telegram: @generalsvr",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:32Z"
+   "at": "2026-12-21T08:55:03Z"
   },
   {
    "name": "Telegram: @anon_prok",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:33Z"
+   "at": "2026-12-21T08:55:04Z"
   },
   {
    "name": "Telegram: @ia_panorama",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:34Z"
+   "at": "2026-12-21T08:55:05Z"
   },
   {
    "name": "Telegram: @mediazonalinks",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:34Z"
+   "at": "2026-12-21T08:55:06Z"
   },
   {
    "name": "Telegram: @ponomarb1",
    "ok": true,
-   "count": 20,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:04:36Z"
+   "at": "2026-12-21T08:55:08Z"
   },
   {
    "name": "Telegram: @istories_media",
    "ok": true,
-   "count": 13,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:37Z"
+   "at": "2026-12-21T08:55:09Z"
   },
   {
    "name": "Telegram: @rybar_america",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:38Z"
+   "at": "2026-12-21T08:55:10Z"
   },
   {
    "name": "Telegram: @operdrain",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:39Z"
+   "at": "2026-12-21T08:55:11Z"
   },
   {
    "name": "Telegram: @exsled",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": null,
-   "at": "2026-12-21T02:04:39Z"
+   "at": "2026-12-21T08:55:13Z"
   },
   {
    "name": "Telegram: @sashakots",
    "ok": true,
-   "count": 12,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:40Z"
+   "at": "2026-12-21T08:55:14Z"
   },
   {
    "name": "Telegram: @gsuskmosobl",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null,
-   "at": "2026-12-21T02:04:42Z"
+   "at": "2026-12-21T08:55:15Z"
   },
   {
    "name": "Telegram: @news_kremlin",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:42Z"
+   "at": "2026-12-21T08:55:16Z"
   },
   {
    "name": "Telegram: @rybar_pacific",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:04:44Z"
+   "at": "2026-12-21T08:55:17Z"
   },
   {
    "name": "Telegram: @AteoGo",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:04:45Z"
+   "at": "2026-12-21T08:55:18Z"
   },
   {
    "name": "Telegram: @misha_anufrienko",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:46Z"
+   "at": "2026-12-21T08:55:19Z"
   },
   {
    "name": "Telegram: @novaya_pishet",
    "ok": true,
    "count": 13,
    "error": null,
-   "at": "2026-12-21T02:04:47Z"
+   "at": "2026-12-21T08:55:21Z"
   },
   {
    "name": "Telegram: @gsuskrf_spb",
    "ok": true,
    "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:48Z"
+   "at": "2026-12-21T08:55:22Z"
   },
   {
    "name": "Telegram: @svobodnieslova",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:49Z"
+   "at": "2026-12-21T08:55:23Z"
   },
   {
    "name": "Telegram: @kommersantvrn",
    "ok": true,
-   "count": 15,
+   "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:50Z"
+   "at": "2026-12-21T08:55:24Z"
   },
   {
    "name": "Telegram: @navalnylivechannel",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:04:51Z"
+   "at": "2026-12-21T08:55:25Z"
   },
   {
    "name": "Telegram: @sergeymiheev",
    "ok": true,
-   "count": 16,
+   "count": 14,
    "error": null,
-   "at": "2026-12-21T02:04:52Z"
+   "at": "2026-12-21T08:55:27Z"
   },
   {
    "name": "Telegram: @polkovnikt",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:04:53Z"
+   "at": "2026-12-21T08:55:28Z"
   },
   {
    "name": "Telegram: @faridaily24",
    "ok": true,
    "count": 16,
    "error": null,
-   "at": "2026-12-21T02:04:54Z"
+   "at": "2026-12-21T08:55:29Z"
   },
   {
    "name": "Telegram: @fsbach",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:55Z"
+   "at": "2026-12-21T08:55:30Z"
   },
   {
    "name": "Telegram: @RepublicMag",
    "ok": true,
    "count": 7,
    "error": null,
-   "at": "2026-12-21T02:04:56Z"
+   "at": "2026-12-21T08:55:31Z"
   },
   {
    "name": "Telegram: @anon_prok_press",
    "ok": true,
    "count": 18,
    "error": null,
-   "at": "2026-12-21T02:04:57Z"
+   "at": "2026-12-21T08:55:32Z"
   },
   {
    "name": "Telegram: @pezdicide",
    "ok": true,
    "count": 19,
    "error": null,
-   "at": "2026-12-21T02:04:58Z"
+   "at": "2026-12-21T08:55:34Z"
   },
   {
    "name": "Telegram: @veronikastepanova20011",
    "ok": true,
    "count": 15,
    "error": null,
-   "at": "2026-12-21T02:04:59Z"
+   "at": "2026-12-21T08:55:35Z"
   },
   {
    "name": "Telegram: @news_sirena",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:05:00Z"
+   "at": "2026-12-21T08:55:36Z"
   },
   {
    "name": "Telegram: @evropar",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:05:01Z"
+   "at": "2026-12-21T08:55:37Z"
   },
   {
    "name": "Telegram: @nefte_baza",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:05:02Z"
+   "at": "2026-12-21T08:55:38Z"
   },
   {
    "name": "Telegram: @Merkacheva",
    "ok": true,
    "count": 15,
    "error": null,
-   "at": "2026-12-21T02:05:04Z"
+   "at": "2026-12-21T08:55:39Z"
   },
   {
    "name": "Telegram: @skmoscowgsu",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "error": null,
-   "at": "2026-12-21T02:05:05Z"
+   "at": "2026-12-21T08:55:41Z"
   },
   {
    "name": "Telegram: @kurskproc",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:05:07Z"
+   "at": "2026-12-21T08:55:41Z"
   },
   {
    "name": "Telegram: @topwar_official",
    "ok": true,
    "count": 16,
    "error": null,
-   "at": "2026-12-21T02:05:08Z"
+   "at": "2026-12-21T08:55:43Z"
   },
   {
    "name": "Telegram: @boevoyprimer",
    "ok": true,
-   "count": 14,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:05:09Z"
+   "at": "2026-12-21T08:55:44Z"
   },
   {
    "name": "Telegram: @patriot_za_granitsey",
    "ok": true,
    "count": 7,
    "error": null,
-   "at": "2026-12-21T02:05:10Z"
+   "at": "2026-12-21T08:55:46Z"
   },
   {
    "name": "Telegram: @opernn",
    "ok": true,
    "count": 14,
    "error": null,
-   "at": "2026-12-21T02:05:11Z"
+   "at": "2026-12-21T08:55:47Z"
   },
   {
    "name": "Telegram: @skrkursk",
    "ok": true,
    "count": 11,
    "error": null,
-   "at": "2026-12-21T02:05:12Z"
+   "at": "2026-12-21T08:55:48Z"
   },
   {
    "name": "Telegram: @brussinf",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:05:13Z"
+   "at": "2026-12-21T08:55:49Z"
   },
   {
    "name": "Telegram: @yurasumy",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": null,
-   "at": "2026-12-21T02:05:14Z"
+   "at": "2026-12-21T08:55:50Z"
   },
   {
    "name": "Telegram: @levada_center",
    "ok": true,
    "count": 6,
    "error": null,
-   "at": "2026-12-21T02:05:15Z"
+   "at": "2026-12-21T08:55:51Z"
   },
   {
    "name": "Telegram: @DvtAdv",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:05:17Z"
+   "at": "2026-12-21T08:55:52Z"
   },
   {
    "name": "Telegram: @Agdchan",
    "ok": true,
    "count": 7,
    "error": null,
-   "at": "2026-12-21T02:05:18Z"
+   "at": "2026-12-21T08:55:53Z"
   },
   {
    "name": "Telegram: @surf_noise1",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null,
-   "at": "2026-12-21T02:05:19Z"
+   "at": "2026-12-21T08:55:55Z"
   },
   {
    "name": "Telegram: @ttepllota",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:05:20Z"
+   "at": "2026-12-21T08:55:56Z"
   },
   {
    "name": "Telegram: @ooooh_love",
    "ok": true,
    "count": 6,
    "error": null,
-   "at": "2026-12-21T02:05:21Z"
+   "at": "2026-12-21T08:55:57Z"
   },
   {
    "name": "Telegram: @sablezubiiytug",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:05:22Z"
+   "at": "2026-12-21T08:55:58Z"
   },
   {
    "name": "Telegram: @chernyx_di",
    "ok": true,
    "count": 4,
    "error": null,
-   "at": "2026-12-21T02:05:23Z"
+   "at": "2026-12-21T08:56:00Z"
   },
   {
    "name": "Telegram: @nfedkoo",
    "ok": true,
    "count": 8,
    "error": null,
-   "at": "2026-12-21T02:05:24Z"
+   "at": "2026-12-21T08:56:01Z"
   },
   {
    "name": "Telegram: @alinlav",
    "ok": false,
    "count": 0,
    "error": "пусто",
-   "at": "2026-12-21T02:05:25Z"
+   "at": "2026-12-21T08:56:02Z"
   },
   {
    "name": "Telegram: @shushannabest",
    "ok": true,
    "count": 9,
    "error": null,
-   "at": "2026-12-21T02:05:27Z"
+   "at": "2026-12-21T08:56:03Z"
   },
   {
    "name": "Telegram: @stepan_alexis",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:05:28Z"
+   "at": "2026-12-21T08:56:04Z"
   },
   {
    "name": "Telegram: @evaelfie_life",
    "ok": true,
    "count": 11,
    "error": null,
-   "at": "2026-12-21T02:05:29Z"
+   "at": "2026-12-21T08:56:06Z"
   },
   {
    "name": "Telegram: @sandrasahara",
    "ok": true,
    "count": 10,
    "error": null,
-   "at": "2026-12-21T02:05:30Z"
+   "at": "2026-12-21T08:56:07Z"
   },
   {
    "name": "Telegram: @zhidkovskiy_talk",
    "ok": true,
    "count": 11,
    "error": null,
-   "at": "2026-12-21T02:05:31Z"
+   "at": "2026-12-21T08:56:08Z"
   },
   {
    "name": "Telegram: @MoscowExchangeOfficial",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": null,
-   "at": "2026-12-21T02:05:32Z"
+   "at": "2026-12-21T08:56:09Z"
   },
   {
    "name": "Telegram: @alfa_investments",
    "ok": true,
    "count": 17,
    "error": null,
-   "at": "2026-12-21T02:05:33Z"
+   "at": "2026-12-21T08:56:11Z"
   },
   {
    "name": "Telegram: @commerc",
    "ok": true,
    "count": 13,
    "error": null,
-   "at": "2026-12-21T02:05:34Z"
+   "at": "2026-12-21T08:56:12Z"
   },
   {
    "name": "Telegram: @tb_invest_official",
    "ok": true,
    "count": 15,
    "error": null,
-   "at": "2026-12-21T02:05:35Z"
+   "at": "2026-12-21T08:56:13Z"
   },
   {
    "name": "Telegram: @Godketing",
    "ok": true,
    "count": 12,
    "error": null,
-   "at": "2026-12-21T02:05:36Z"
+   "at": "2026-12-21T08:56:14Z"
   },
   {
    "name": "Telegram: @ecotopor",
    "ok": true,
    "count": 20,
    "error": null,
-   "at": "2026-12-21T02:05:38Z"
+   "at": "2026-12-21T08:56:15Z"
   },
   {
    "name": "Telegram: @lukoilofficial",
    "ok": true,
    "count": 4,
    "error": null,
-   "at": "2026-12-21T02:05:39Z"
+   "at": "2026-12-21T08:56:16Z"
   },
   {
    "name": "Telegram: @DeCenter",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": null,
-   "at": "2026-12-21T02:05:40Z"
+   "at": "2026-12-21T08:56:17Z"
   },
   {
    "name": "Telegram: @PRO_biz_channel",
    "ok": true,
    "count": 16,
    "error": null,
-   "at": "2026-12-21T02:05:41Z"
+   "at": "2026-12-21T08:56:18Z"
   },
   {
    "name": "Telegram",
    "ok": true,
-   "count": 3158,
+   "count": 3155,
    "error": null,
-   "at": "2026-12-21T02:05:41Z"
+   "at": "2026-12-21T08:56:18Z"
   },
   {
    "name": "GDELT",
    "ok": false,
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=palace%20raise%20concern%20burnham%20plan%20sourcelang:english&mode=ArtList&maxrecords=250&timespan=24h&f",
-   "at": "2026-12-21T02:07:46Z"
+   "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=hyperliquid%20restrict%20kucoin%20linked%20wallet%20sourcelang:english&mode=ArtList&maxrecords=250&timesp",
+   "at": "2026-12-21T08:58:17Z"
   },
   {
    "name": "Перевод (Google Translate)",
    "ok": true,
-   "count": 49,
+   "count": 69,
    "error": null,
-   "at": "2026-12-21T02:08:54Z"
+   "at": "2026-12-21T09:00:02Z"
   }
  ]
 }
